@@ -1,0 +1,3 @@
+# local secrets (e.g. GOOGLE_PHOTO_ALBUM, the album share link)
+.env
+.env.*
